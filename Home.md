@@ -4,5 +4,8 @@ Welcome to the Social Petwork wiki!
 
 ---
 [Social Petwork live]()
-* [MVP List](https://github.com/taylormusolf/the-social-petwork/wiki/MVP-List)
-* [Schema](https://github.com/taylormusolf/the-social-petwork/wiki/Schema)
+* [MVP List](MVP-List)
+* [Schema](Schema)
+* [Sample State](sample-state)
+* [Frontend routes and components](frontend-routes)
+* [Backend routes](backend-routes)
